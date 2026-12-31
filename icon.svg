@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#4e2611"/>
+      <stop offset="55%" stop-color="#261107"/>
+      <stop offset="100%" stop-color="#110703"/>
+    </radialGradient>
+    <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0a6"/>
+      <stop offset="30%" stop-color="#b98d20"/>
+      <stop offset="52%" stop-color="#f6df8c"/>
+      <stop offset="78%" stop-color="#8b6510"/>
+      <stop offset="100%" stop-color="#f6df8c"/>
+    </linearGradient>
+    <linearGradient id="baseWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d4209"/>
+      <stop offset="28%" stop-color="#c99e2e"/>
+      <stop offset="52%" stop-color="#f5dc82"/>
+      <stop offset="78%" stop-color="#9a7215"/>
+      <stop offset="100%" stop-color="#4e3706"/>
+    </linearGradient>
+    <linearGradient id="midWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a744e"/>
+      <stop offset="30%" stop-color="#e5d5b2"/>
+      <stop offset="52%" stop-color="#fff8e8"/>
+      <stop offset="78%" stop-color="#c8b389"/>
+      <stop offset="100%" stop-color="#766241"/>
+    </linearGradient>
+    <radialGradient id="topIvory" cx="36%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#fffffc"/>
+      <stop offset="46%" stop-color="#f8efda"/>
+      <stop offset="84%" stop-color="#e2d1ab"/>
+      <stop offset="100%" stop-color="#c4ad7e"/>
+    </radialGradient>
+    <linearGradient id="crownGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6bd"/>
+      <stop offset="45%" stop-color="#ebc13b"/>
+      <stop offset="100%" stop-color="#91680b"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="rubyGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fca5a5"/>
+      <stop offset="45%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#6b1010"/>
+    </radialGradient>
+    <radialGradient id="rivetGrad" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#fff5bf"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#5d4209"/>
+    </radialGradient>
+    <clipPath id="boardClip">
+      <rect x="26" y="26" width="460" height="460" rx="74"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="url(#bgGrad)"/>
+
+  <g clip-path="url(#boardClip)" opacity="0.22">
+    <rect x="26" y="26" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="256" y="26" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="141" y="141" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="371" y="141" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="26" y="256" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="256" y="256" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="141" y="371" width="115" height="115" fill="#f3e3c2"/>
+    <rect x="371" y="371" width="115" height="115" fill="#f3e3c2"/>
+  </g>
+
+  <rect x="20" y="20" width="472" height="472" rx="80" fill="none" stroke="url(#goldFrame)" stroke-width="10"/>
+  <rect x="34" y="34" width="444" height="444" rx="68" fill="none" stroke="#f6df8c" stroke-width="2.5" opacity="0.45"/>
+
+  <circle cx="68" cy="68" r="8" fill="#0d0603" opacity="0.65"/>
+  <circle cx="68" cy="66" r="7" fill="url(#rivetGrad)"/>
+  <circle cx="444" cy="68" r="8" fill="#0d0603" opacity="0.65"/>
+  <circle cx="444" cy="66" r="7" fill="url(#rivetGrad)"/>
+  <circle cx="68" cy="446" r="8" fill="#0d0603" opacity="0.65"/>
+  <circle cx="68" cy="444" r="7" fill="url(#rivetGrad)"/>
+  <circle cx="444" cy="446" r="8" fill="#0d0603" opacity="0.65"/>
+  <circle cx="444" cy="444" r="7" fill="url(#rivetGrad)"/>
+
+  <ellipse cx="256" cy="368" rx="158" ry="86" fill="#000000" opacity="0.52"/>
+  <ellipse cx="256" cy="356" rx="146" ry="78" fill="#000000" opacity="0.34"/>
+
+  <path d="M110 292 L110 324 A146 92 0 0 0 402 324 L402 292 Z" fill="url(#baseWall)"/>
+  <ellipse cx="256" cy="292" rx="146" ry="92" fill="#d4af37" stroke="#f6df8c" stroke-width="4"/>
+
+  <path d="M110 238 L110 282 A146 90 0 0 0 402 282 L402 238 Z" fill="url(#midWall)"/>
+  <ellipse cx="256" cy="238" rx="146" ry="90" fill="url(#topIvory)" stroke="url(#goldFrame)" stroke-width="7"/>
+
+  <ellipse cx="256" cy="238" rx="116" ry="70" fill="none" stroke="#c9a234" stroke-width="4.5" opacity="0.72"/>
+  <ellipse cx="256" cy="238" rx="96" ry="56" fill="none" stroke="#9e7a20" stroke-width="2" opacity="0.45"/>
+
+  <ellipse cx="242" cy="198" rx="94" ry="40" fill="url(#shineGrad)"/>
+
+  <path d="M192 266 L180 198 L226 228 L256 174 L286 228 L332 198 L320 266 Z" fill="#3a2505" opacity="0.32" transform="translate(0,6)"/>
+  <path d="M190 264 L178 194 L224 226 L256 170 L288 226 L334 194 L322 264 Q256 280 190 264 Z" fill="url(#crownGrad)" stroke="#634508" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M190 264 Q256 280 322 264 L320 278 Q256 293 192 278 Z" fill="#a87b15" stroke="#634508" stroke-width="4" stroke-linejoin="round"/>
+
+  <circle cx="178" cy="190" r="10.5" fill="#fff3b8" stroke="#634508" stroke-width="3.5"/>
+  <circle cx="256" cy="166" r="12" fill="#fff3b8" stroke="#634508" stroke-width="3.5"/>
+  <circle cx="334" cy="190" r="10.5" fill="#fff3b8" stroke="#634508" stroke-width="3.5"/>
+
+  <ellipse cx="256" cy="248" rx="11" ry="9" fill="url(#rubyGrad)" stroke="#fff3c7" stroke-width="2.5"/>
+  <circle cx="222" cy="252" r="5" fill="#fff3c7" opacity="0.88"/>
+  <circle cx="290" cy="252" r="5" fill="#fff3c7" opacity="0.88"/>
+</svg>
