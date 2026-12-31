@@ -139,13 +139,13 @@ jobs:
                   if "android:screenOrientation" in tag:
                       tag = re.sub(
                           r'android:screenOrientation="[^"]*"',
-                          'android:screenOrientation="fullSensor"',
+                          'android:screenOrientation="sensorLandscape"',
                           tag
                       )
                   else:
                       tag = tag.replace(
                           "<activity",
-                          '<activity android:screenOrientation="fullSensor"',
+                          '<activity android:screenOrientation="sensorLandscape"',
                           1
                       )
                   if "android:configChanges" not in tag:
@@ -197,6 +197,7 @@ jobs:
           package __APP_ID__;
 
           import android.content.Context;
+          import android.content.pm.ActivityInfo;
           import android.os.Build;
           import android.os.Bundle;
           import android.os.VibrationEffect;
@@ -216,6 +217,7 @@ jobs:
               @Override
               protected void onCreate(Bundle savedInstanceState) {
                   super.onCreate(savedInstanceState);
+                  setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
                   getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
                   hideSystemUI();
                   setupJsBridge();
@@ -225,6 +227,7 @@ jobs:
               @Override
               public void onResume() {
                   super.onResume();
+                  setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
                   hideSystemUI();
               }
 
