@@ -1,0 +1,8 @@
+{
+  "appId": "com.seifeddine.dama",
+  "appName": "DAMA",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#120905"
+  }
+}
